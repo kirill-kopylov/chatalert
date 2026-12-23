@@ -1,6 +1,6 @@
 # ChatAlert — AI Lead Finder for Telegram Chats
 
-**ChatAlert** is an AI-powered Telegram chat monitoring service that tracks public local, expat, and niche communities 24/7, separates genuine client requests from spam and competitor ads, and sends matching leads straight to your Telegram as soon as they appear.
+**ChatAlert** is an AI-powered Telegram chat monitoring service that tracks 40,000+ active local, expat, and niche chats 24/7, separates genuine client requests from spam and competitor ads, and sends matching leads straight to your Telegram as soon as they appear.
 
 - 🌐 Website: [https://chatalert.cc/](https://chatalert.cc/)
 - 🌍 Leads Directory (EN): [https://chatalert.cc/en/leads/](https://chatalert.cc/en/leads/)
@@ -32,7 +32,7 @@ Freelancers, local service providers, and agencies often lose clients because th
 ### Возможности
 - **Понимание смысла**: нейросеть отличает реальный запрос клиента от рекламы исполнителей, отсекает дубли и серийный спам.
 - **Быстрая доставка**: вы получаете заявку сразу после публикации в чате и отвечаете одним из первых.
-- **Широкий охват**: районные, городские, туристические и экспатские сообщества (Дубай, Бали, Пхукет, Россия, Турция, Грузия, Сербия, Черногория, Испания, Казахстан и десятки других стран).
+- **Охват 40 000+ активных чатов**: районные, городские, туристические и экспатские сообщества (Дубай, Бали, Пхукет, Россия, Турция, Грузия, Сербия, Черногория, Испания, Казахстан и десятки других стран).
 - **Каталог направлений**: выберите свою нишу и город на [chatalert.cc/poisk-klientov/](https://chatalert.cc/poisk-klientov/) и посмотрите реальный поток заявок в день.
 - **Бесплатный пробный период** без привязки карты — запуск в [@chatalertapp_bot](https://t.me/chatalertapp_bot) занимает ~20 секунд.
 
